@@ -45,10 +45,4 @@ To-date, 4 games comprise the "Monster Dream" mythos:
 <div class="description">Characters of the story</div>
 </a>
 
-<a href="Nix" class="grid-item type-2">
-<div class="icon"><img src="/assets/characters/icon/NixIcon.png" alt="nix" style="width: 150px; height: 150px;"></div>
-<div class="title">Nix</div>
-<div class="description">An old God and leader of the Meteorite Association</div>
-</a>
-
 </div>
