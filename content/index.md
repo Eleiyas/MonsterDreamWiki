@@ -6,7 +6,9 @@ enableToc: false
 # Monster Dream Wiki
 This wiki aims to collate all the information, lore, and world-building across the games set in [[Bone Nail]]'s self-titled "Monster Dream" series. 
 
-It will not include gameplay elements, walkthroughs or guides for any of the games, outside of the noting various endings, which are core to how some events unfold.
+It will not include gameplay elements, walkthroughs or guides for any of the games, outside of noting various endings, which are core to how some events unfold.
+
+**THIS WIKI WILL CONTAIN SPOILERS FOR ALL THE GAMES!**
 
 # Games
 To-date, 4 games comprise the "Monster Dream" mythos:

@@ -2,11 +2,11 @@
 
 <img class="gamelogo" src="/assets/logo/YSYLogo.png">
 
-**Yog-Sothoth's Yard** is a [Lovecraftian](https://en.wikipedia.org/wiki/Lovecraftian_horror)-inspired [Dating Sim](https://en.wikipedia.org/wiki/Dating_sim) and [Business simulation game](https://en.wikipedia.org/wiki/Business_simulation_game), created by [Bone Nail Studio](https://x.com/BoneNailStudio) and published by [Shochiku Japan](https://game.shochiku.co.jp/). It was released for Windows via [Steam](https://store.steampowered.com/) on 20th October 2023.
+**Yog-Sothoth's Yard** is a [Lovecraftian](https://en.wikipedia.org/wiki/Lovecraftian_horror)-inspired [Dating Sim](https://en.wikipedia.org/wiki/Dating_sim) and [Business simulation game](https://en.wikipedia.org/wiki/Business_simulation_game), created by [[Bone Nail]] and published by [Shochiku Japan](https://game.shochiku.co.jp/). It was released for Windows via [Steam](https://store.steampowered.com/) on 20th October 2023.
 
 The game takes place in an alternate reality where spirits and other supernatural beings are commonplace. The protagonist inherits a villa burdened with debt, aiming to turn it into a blossoming hotel business, becoming close with the diverse staff, and uncovering dark-dealings along the way.
 
-It is the second game within the "Monster Dream" mythos.
+It is the second game within the "Monster Dream" mythos, although chronologically takes place first.
 
 ## Story
 The player assumes the role of the Protagonist ([[Yincheng Zhang]]), the adopted son of renowned meteorite researcher [[Ximu Zhang]], commonly known as “the Professor”. Following Zhang's sudden death, the protagonist inherits an abandoned villa situated in an isolated and seemingly inaccessible location.
