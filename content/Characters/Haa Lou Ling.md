@@ -2,7 +2,9 @@
 title: Haa Lou Ling
 enableToc: false
 ---
+
 > [!character] Character
+>
 > # Haa Lou Ling
 >
 > ![[HaaLouLingPortrait.png]]
@@ -11,11 +13,12 @@ enableToc: false
 >
 > **Species:** Half-Spirit
 > **Relatives:** Haa Lou Yin (Father), Lau Sou (Mother)
-> **Affiliations:** Haa Lou Village
+> **Affiliations:** Haa Lou Village, The Yard
 
 **Haa Lou Ling** is a half-spirit that [[Yinchen Zhang]] eventually hired to work as a Chef at the Hotel. She only appears in [[Yog-Sothoth's Yard]].
 
 # Background
+
 Ling is straightforward, earnest and often extremely literal. She has difficulty softening criticism and will openly identify inferior ingredients, altered recipes or shortcuts in food preparation. Although her bluntness can create misunderstandings, it generally comes from sincerity rather than hostility.
 
 She holds herself to strict standards as both a chef and a spirit hunter. Ling believes that a dish should preserve the intention behind its recipe and strongly objects to reducing its quality merely for convenience or profit. At the same time, she gradually learns that cooking is not defined solely by technical perfection, but also by the experiences and emotions it creates for the people eating it.
@@ -31,6 +34,7 @@ Ling was taught that the blade would respond when its wielder brought their own 
 The blade also appears to possess a will of its own. When Ling's parents disappear, it guides her away from Haa Lou Village and eventually leads her to the Yard. Ling later believes that following its direction was the correct decision, as it brought her to [[Yinchen Zhang]] and to a new family.
 
 # Chronology
+
 Haa Lou Ling was raised in [[Haa Lou Village]] as the only daughter of **Haa Lou Yin** and **Lau Sou**. Her father was the head of the Haa Lou family, a lineage of spirit hunters whose members were trained to protect humans from hostile supernatural beings. Her mother was herself a spirit, giving Ling mixed human and spirit ancestry.
 
 Although Haa Lou Yin was an accomplished spirit hunter, he preferred cooking to combat. Lau Sou consequently undertook much of the family's travelling and hunting work. During Ling's childhood, her mother would sometimes disappear into the mountains for several days before returning with game and stories of her journeys, while her father prepared meals for the family.
@@ -40,6 +44,7 @@ Ling inherited both sides of her upbringing. She was trained to use the family's
 The Haa Lou family's teachings presented the relationship between humans and spirits as fundamentally hostile. Ling was taught that a spirit hunter's duty was to protect human life and eliminate spirits that threatened it. This belief became increasingly difficult for her to reconcile with her own ancestry.
 
 # Story
+
 Ling arrives at the Yard while searching for her missing parents. Although she is initially unfamiliar with the hotel and its residents, Yinchen invites her to remain and allows her to use the Yard as a base for her search.
 
 Constructing her room formally recruits her as the third principal staff member. Her arrival unlocks the Restaurant and allows Yinchen to begin exploring the surrounding forest for ingredients. Upgrading her room unlocks additional recipes for use in the Restaurant.
@@ -69,4 +74,3 @@ Haa Lou Yin and Lau Sou encourage Ling to participate in the ceremony, demonstra
 Ling realises that her desire to become stronger was never motivated by ambition. At first she wanted strength so that she could find and be accepted by her family. After joining the Yard, she instead wants strength so that she can protect the family she has found there.
 
 The vision also suggests that Ling's parents left part of their concern for her within the Spirit-Slaying Tang Blade. After the event, the weapon responds to Ling again without relying upon the souls previously imprisoned inside it.
-

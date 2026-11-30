@@ -2,7 +2,9 @@
 title: Tlipoca
 enableToc: false
 ---
+
 > [!character] Character
+>
 > # Tlipoca
 >
 > ![[TlipocaPortrait.png]]
@@ -11,11 +13,12 @@ enableToc: false
 >
 > **Species:** Death
 > **Relatives:** Unknown
-> **Affiliations:** [[Death Tower]]
+> **Affiliations:** [[Death Tower]], The Yard
 
 **Tlipoca** is a Great Death from the [[Death Tower]]. She is hired to work as a receptionist at the Hotel in [[Yog-Sothoth's Yard]], is the protagonist of [[Trainee Death Simulator]], and makes a brief cameo in [[The Piper of Dawn]].
 
 # Background
+
 Tlipoca is a reaper (Death) associated with Death Tower and the dream-realm of [[Teotihuacan]]. Although she initially identifies herself only as a **Trainee Death**, she is ultimately revealed to be a reincarnation or fragment of a far older and more powerful being who possessed the same name.
 
 According to [[Xolotl]], the original Tlipoca was one of the ancient reapers responsible for harvesting souls and sustaining the world through death and sacrifice. She was exceptionally obedient and diligent, completing every task assigned to her and repeatedly exceeding the amount of work expected of her. Without actively seeking power, she eventually harvested more lives than any of the other reapers.
@@ -27,6 +30,7 @@ A reaper does not merely collect a soul. The grief, terror and final cries of th
 The other greater reapers eventually concluded that Tlipoca could no longer endure her existence. Xolotl participated in her destruction and consumed one third of her heart, acquiring both part of her power and the voices of a third of the people Tlipoca had killed. Xolotl regarded this as an act of mercy that allowed Tlipoca to sleep peacefully, although Tlipoca herself later remembers the event as a betrayal.
 
 # Chronology
+
 Even after the original Tlipoca's destruction, considerable power remained within her body. [[Cihuatl]] proposed scattering this power across the world and using it to create numerous lesser reapers. These beings would automatically perform the tasks previously assigned to the greater reapers and became known as **Trainee Deaths**.
 
 The Trainee Deaths resemble one another closely and are generally treated as interchangeable servants of Death Tower. Each is assigned souls to harvest and is expected to repay an ongoing debt to the Tower through their work.
@@ -38,6 +42,7 @@ Xolotl agrees to present this modification to Cihuatl. She nevertheless warns th
 Xolotl subsequently erases Yinchen's and Tlipoca's memories of their meeting to prevent disruption to the timeline. She predicts that one of the countless Trainee Deaths created from Tlipoca's remains will eventually recover the original's memories and power.
 
 # Story
+
 The present Tlipoca begins her existence as one of Death Tower's many Trainee Deaths. She is trained by Cihuatl, whom she addresses as her teacher, and follows her instructions with almost complete obedience.
 
 Tlipoca initially regards living creatures primarily as containers for souls. She is capable of assigning a destined point of death to a creature, after which apparently natural circumstances will bring about that outcome. She can also use **Slaughter** to destroy a body directly and forcibly extract its soul.

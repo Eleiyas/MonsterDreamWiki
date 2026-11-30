@@ -10,23 +10,25 @@ enableToc: false
 > ![[LittleLeafPortrait.png]]
 >
 > ## Info
+>
 > **Species:** Human (Initially), Bioroid
 > **Relatives:** Unknown
-> **Affiliations:** [[Guanghua College]]
->
+> **Affiliations:** [[Guanghua College]], The Yard
 
 **Little Leaf** is a bioroid maid that [[Yinchen Zhang]] inherited alongside the Hotel. She only appears in [[Yog-Sothoth's Yard]].
 
 # Background
+
 Before becoming a bioroid, Little Leaf was a human named **Ye Ying**. Orphaned at a young age, she passed through several foster families before spending much of her childhood and adolescence living at schools. Despite this instability, she became an exceptionally capable student and developed a strong interest in scientific research.
 
 Ye Ying eventually studied at [[Guanghua College]], where she worked in a laboratory overseen by [[Ximu Zhang]]. Ye Ying greatly valued her work at the laboratory and regarded it as one of the first places where she had experienced a sense of belonging.
 
 During her time at the college, Ye Ying was exposed to [[CP-06]], a highly active meteorite sample. The contamination caused rapid and irreversible damage to her organs. Conventional treatment could prolong her life only by replacing her bodily functions with permanent mechanical support.
 
-Zhang offered Ye Ying a place in [[Project PURUSA]], an experimental programme intended to preserve a person through an artificial biological body. He warned her that the project was incomplete and that surviving indefinitely might become a curse rather than a gift. Ye Ying nevertheless chose to participate, believing that continued existence would allow her to meet the people important to her again.
+Ximu Zhang offered Ye Ying a place in [[Project PURUSA]], an experimental programme intended to preserve a person through an artificial biological body. He warned her that the project was incomplete and that surviving indefinitely might become a curse rather than a gift. Ye Ying nevertheless chose to participate, believing that continued existence would allow her to meet the people important to her again.
 
 # Chronology
+
 Before Ye Ying underwent the PURUSA procedure, an accident caused a power failure and containment breach at the Guanghua College laboratory. Ye Ying became trapped inside a sealed room while [[Yinchen Zhang]] remained outside.
 
 Unable to open the door, Yinchen stayed and spoke with her through it. Using a nearby telescope, they helped Ye Ying locate Orion, Sirius, the Winter Triangle and the Rose Nebula. Their conversation turned to names, identity and whether a person remained the same after their body had changed.
@@ -42,6 +44,7 @@ Her artificial heart is powered by a special stone capable of resonating with Yi
 Following Ximu Zhang's death, Little Leaf is among the possessions and unfinished research inherited by Yinchen upon his acquisition of The Yard. She has no name when she first awakens, and the protagonist gives her the name “Little Leaf”.
 
 # Story
+
 Little Leaf is the first principal staff member to join The Yard and serves as its maid. After the construction of her room, she is formally recruited, whereby she undertakes maid-like duties, such as cleaning of the Hotel.
 
 She also creates and maintains the **Little Bunnies**, small mechanical cleaners that assist with the Yard's upkeep. Although she is nominally employed as a maid, Little Leaf possesses considerable knowledge of engineering, astronomy, machinery and experimental science as a result of Ye Ying's education and her time in Zhang's laboratory.
